@@ -4,5 +4,5 @@
 sudo apt install texlive-xetex latexmk
 
 # ebook
-# sudo apt install calibre
-sudo apt install pandoc
+# pandoc runs in docker, see ebook/2epub.sh
+sudo apt install texlive-extra-utils poppler-utils optipng
